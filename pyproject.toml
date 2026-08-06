@@ -1,0 +1,13 @@
+[project]
+name = "muse-minimax-refine"
+description = "Standalone img2img-style second-pass 'hi-res fix' node for MiniMax H3 — pick one of up to four candidate clips (e.g. cheap low-res scouting passes) and re-sample it at a higher resolution via partial-denoise, with optional reference-image identity locking. Companion to Muse Minimax Director, no dependency on it."
+version = "1.0.0"
+license = { file = "LICENSE" }
+
+[project.urls]
+Repository = "https://github.com/muse-collective-26/MiniMaxH3-Refine"
+
+[tool.comfy]
+PublisherId = "muse-collective"
+DisplayName = "Muse Minimax Refine"
+Icon = ""
