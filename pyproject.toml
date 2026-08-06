@@ -5,7 +5,7 @@ version = "1.0.0"
 license = { file = "LICENSE" }
 
 [project.urls]
-Repository = "https://github.com/muse-collective-26/MiniMaxH3-Refine"
+Repository = "https://github.com/muse-collective-26/Muse-MiniMax-H3-Refine"
 
 [tool.comfy]
 PublisherId = "muse-collective"
